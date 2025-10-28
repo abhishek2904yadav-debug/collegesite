@@ -1,0 +1,66 @@
+/* Main container */
+.main-container {
+  display: flex;
+  flex-direction: row; /* video and text side by side on large screens */
+  align-items: flex-start;
+  justify-content: center;
+  gap: 50px; /* space between video and text */
+  padding: 60px 20px;
+  flex-wrap: wrap; /* wrap on smaller screens */
+  background-color: #f9f9f9; /* optional */
+}
+
+/* Video styling */
+.Video video {
+  width: 500px; /* adjust size */
+  margin-top: 90px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Text (manu) styling */
+.manu {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  gap: 20px; /* space between heading, subheading, paragraphs */
+  color: #333;
+}
+
+.manu h5 {
+  font-size: 1.2rem;
+  color: #ff7a1a;
+  font-weight: 500;
+  margin: 0;
+}
+
+.manu h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.manu p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .main-container {
+    flex-direction: column; /* stack on small screens */
+    align-items: center;
+  }
+
+  .Video video {
+    width: 100%;
+  }
+
+  .manu {
+    max-width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,139 @@
+/* Header Base */
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(135deg, #1b263b 0%, #0f1626 100%);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease-in-out;
+  
+}
+
+/* Navbar */
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  width: 130px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* Menu List */
+.menu-list {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.menu-link {
+  text-decoration: none;
+  color: #ffffff;
+
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.menu-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #ff7a1a;
+  left: 0;
+  bottom: -5px;
+  transition: all 0.3s ease;
+}
+
+.menu-link:hover::after {
+  width: 100%;
+}
+
+.menu-link:hover {
+  color: #ff7a1a;
+  transform: translateY(-2px);
+}
+
+/* Buttons */
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Login Button */
+.login-btn {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  background: transparent;
+}
+
+.login-btn:hover {
+  background-color: #ff7a1a;
+  border-color: #ff7a1a;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Signup Button */
+.signup-btn {
+  background-color: #ff7a1a;
+  color: #ffffff;
+  border: 2px solid #ff7a1a;
+}
+
+.signup-btn:hover {
+  background-color: transparent;
+  color: #ff7a1a;
+  border-color: #ff7a1a;
+  transform: translateY(-2px);
+}
+
+/* Responsive Navbar */
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu-list {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .auth-buttons {
+    justify-content: center;
+  }
+}
+
+/* Optional: Smooth hover shadow effect for navbar */
+.header:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}

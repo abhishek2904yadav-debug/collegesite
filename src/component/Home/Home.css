@@ -1,0 +1,66 @@
+/* Container */
+.home-container {
+  background-image: url("../../assets/home.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;               /* full screen height */
+  display: flex;
+  justify-content: center;     /* horizontal center */
+  align-items: center;         /* vertical center */
+  text-align: center;
+  color: #fff;                 /* white text for contrast */
+  position: relative;
+}
+
+/* Overlay (optional for readability) */
+.home-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* dark transparent layer */
+  z-index: 0;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  z-index: 1;                  /* above overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero text styles */
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  width : 55% ;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  width : 70% ;
+
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+/* Button styling */
+.hero-btn {
+  background-color: #e65500;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #ff7a1a;
+  transform: scale(1.05);
+}

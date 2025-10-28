@@ -1,0 +1,134 @@
+/* Container for the whole page */
+.counselor-container {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+/* Header section */
+.counselor-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #333;
+  position: relative;
+}
+
+.counselor-header h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #ff7a1a;
+  margin: 15px auto 0 auto;
+  border-radius: 2px;
+}
+
+.counselor-header p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Card container */
+.counselor-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Individual card */
+.counselor-card {
+  position: relative;
+  background-color: #fff;
+  width: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Card hover effect */
+.counselor-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark overlay on hover */
+.counselor-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: 0.4s ease;
+  border-radius: 20px;
+}
+
+.counselor-card:hover::before {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* Card image */
+.counselor-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  transition: transform 0.4s ease;
+}
+
+.counselor-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Card content */
+.counselor-card h3 {
+  margin: 15px 0 5px;
+  font-size: 1.3rem;
+  color: #ff7a1a;
+  z-index: 2;
+  position: relative;
+}
+
+.counselor-card p {
+  font-size: 0.95rem;
+  color: #333;
+  padding: 0 15px 20px 15px;
+  line-height: 1.6;
+  z-index: 2;
+  position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1000px) {
+  .counselor-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Optional fade-in animation for cards */
+.counselor-card {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.counselor-card:nth-child(1) { animation-delay: 0.1s; }
+.counselor-card:nth-child(2) { animation-delay: 0.3s; }
+.counselor-card:nth-child(3) { animation-delay: 0.5s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
